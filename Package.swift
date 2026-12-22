@@ -16,7 +16,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/tradplus/TradPlusAdSDK-SPM.git",
-            .exact("15.20.0")
+            .exact("15.20.1")
         ),
         .package(
             url: "https://github.com/googleads/swift-package-manager-google-interactive-media-ads-ios.git",
@@ -36,8 +36,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "TPGoogleIMAAdapter",
-            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-GoogleIMA/releases/download/15.20.0/TPGoogleIMAAdapter-15.20.0.xcframework.zip",
-            checksum: "0058182b502c8c0901c783d623b4171d2ff96443b8378b87d4cdae74ef1a0716"
+            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-GoogleIMA/releases/download/15.20.1/TPGoogleIMAAdapter-15.20.1.xcframework.zip",
+            checksum: "fe06af95bcfab6bd3b5017fa8ed4754f397912613389455e5d08b2ae5dac458d"
         ),
     ]
 )
